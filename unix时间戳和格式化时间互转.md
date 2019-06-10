@@ -1,7 +1,7 @@
 
-在shell/mac获取当前时间的unix时间戳（秒）： `date "+%s"` 
-* 毫秒级时间戳格式为：+%s%3N 
-* 纳秒级时间戳格式为：+%s%N
+在shell/mac终端获取当前时间的unix时间戳（秒）： `date "+%s"` 
+* 毫秒级时间戳格式为：+%s%3N，该格式对mac终端无效
+* 纳秒级时间戳格式为：+%s%N，
 
 在shell获取指定格式化时间的unix时间戳（秒）： `date -d "2019-06-10 09:00:00" "+%s"` 
 * 接受的日期格式包括：yyyy-mm-dd、yyyymmdd、mm/dd/yyyy
