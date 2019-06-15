@@ -13,3 +13,5 @@
 
 切换输入法：cmd - 空格 
 
+强制退出（相当于windows任务管理器）：opt - cmd - esc
+
