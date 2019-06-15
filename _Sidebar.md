@@ -1,6 +1,7 @@
 ## it基础技能
 
-* 【】  
+* [mac使用技巧](https://github.com/BeetleMai/hello-world/wiki/mac%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7)
+  
 * [各种时间格式互转](https://github.com/BeetleMai/hello-world/wiki/%E5%90%84%E7%A7%8D%E6%97%B6%E9%97%B4%E6%A0%BC%E5%BC%8F%E4%BA%92%E8%BD%AC) 
 
 ## 理财 
