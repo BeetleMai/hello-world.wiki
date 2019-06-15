@@ -15,5 +15,10 @@
 
 强制退出（相当于windows任务管理器）：opt - cmd - esc 
 
-完整快捷键
+完整快捷键请看：https://support.apple.com/zh-cn/HT201236 
+
+
+
+（完）
+
 
