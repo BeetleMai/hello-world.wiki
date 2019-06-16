@@ -31,7 +31,7 @@
 
 ------
 
-视图
+## 视图
 
 放大/缩小
 
@@ -43,7 +43,9 @@
 
 ------
 
-编辑-字符编码
+## 编辑 
+
+### 字符编码
 
 utf-8编码内容可能被显示为乱码，可在安装插件页搜索 ConvertToUTF8 并安装，安装后即可正确显示，并在文件菜单下增加转码菜单“Set File Eocoding to”。
 
@@ -55,9 +57,7 @@ gbk编码内容可能被显示为乱码，可在安装插件页搜索 GBK Suppor
 "default_encoding": "UTF-8"
 ```
 
-------
-
-编辑-缩进
+### 缩进
 
 自动缩进
 
@@ -75,9 +75,7 @@ gbk编码内容可能被显示为乱码，可在安装插件页搜索 GBK Suppor
 
 缩进： tab ，反缩进： shift + tab ，可选中多行缩进/反缩进。 
 
-------
-
-编辑-自动完成
+### 自动完成
 
 首选项 - 设置 - User ，添加以下内容：
 ```
@@ -85,9 +83,7 @@ gbk编码内容可能被显示为乱码，可在安装插件页搜索 GBK Suppor
 "auto_complete_commit_on_tab": true
 ```
 
-------
-
-编辑-查找和替换
+### 查找和替换
 
 快捷键操作
 
@@ -123,9 +119,7 @@ gbk编码内容可能被显示为乱码，可在安装插件页搜索 GBK Suppor
 
 使用正则： alt + r （ alt + cmd + r ）
 
-------
-
-编辑-vim 模式
+### vim 模式
 
 打开 vim ：首选项 - 设置 - User ，将 ignored_packages 取值设置为空列表。 
 
@@ -133,9 +127,7 @@ gbk编码内容可能被显示为乱码，可在安装插件页搜索 GBK Suppor
 
 关闭 vim：首选项 - 设置 - User ，将 ignored_packages 取值设置为"Vintage"。
 
-------
-
-其它-JSON格式化
+### JSON格式化
 
 安装插件：pretty json
 
