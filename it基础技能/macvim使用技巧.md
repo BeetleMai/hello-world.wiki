@@ -1,11 +1,13 @@
 
-此文档描述的vim，指macvim。
+如果要在mac上使用vim，macvim。
 
 macvim主页：https://macvim-dev.github.io/macvim/
 
 ## 安装 
 
-可以下载dmp安装，或者使用homebrew
+可以下载dmp安装，或者使用homebrew安装。
+
+
 
 mac下安装vim，建议安装带gui的macvim，在其中使用鼠标比较方便。 
 
