@@ -32,7 +32,10 @@ dmp文件可以在主页的下载入口找到，安装后会在启动器添加ma
 
 命令模式下输入 `NERDTree` 即在窗口左侧展示目录树。
 
-常用设定如下，可写到配置文件
+常用按键如下：
+* ctrl -
+
+常用配置如下：
 ```
 "" 启动的时候默认开启 NERDTree（au 即 autocmd）
 au VimEnter * NERDTree
