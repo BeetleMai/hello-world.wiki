@@ -22,11 +22,13 @@ dmp文件可以在主页的下载入口找到，安装后会在启动器添加ma
 
 ## 配置 
 
-如同其它平台，在 ~ 下建立配置文件 .vimrc 。
+如同其它平台，在 ~ 目录下建立配置文件 .vimrc 。
 
 ### 目录树
 
-目录树需要插件NERDTree。NERDTree 主页： https://www.vim.org/scripts/script.php?script_id=1658 ，在主页可以
+目录树需要插件NERDTree。NERDTree 主页： https://www.vim.org/scripts/script.php?script_id=1658 ，在主页可以下载到 NERD_tree.zip文件。
+
+在 ~ 目录下建立文件夹 .vim，并
 
 （完）
 
