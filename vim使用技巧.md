@@ -1,7 +1,7 @@
 
 ## 安装 
 
-mac下安装vim，建议安装带gui的macvim，可以用鼠标选中 
+mac下安装vim，建议安装带gui的macvim，在其中使用鼠标比较方便。 
 
 前提，先安装好homebrew。 
 
