@@ -7,9 +7,8 @@ macvim主页：https://macvim-dev.github.io/macvim/
 
 可以下载dmp安装，或者使用homebrew安装。
 
-dmp文件可以在主页的下载入口找到，
+dmp文件可以在主页的下载入口找到，安装后会在启动器添加macvim，建议使用这种方法安装。
 
-mac下安装vim，建议安装带gui的macvim，在其中使用鼠标比较方便。 
 
 记得先安装好homebrew。 
 
