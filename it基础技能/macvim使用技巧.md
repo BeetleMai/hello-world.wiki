@@ -32,7 +32,17 @@ dmp文件可以在主页的下载入口找到，安装后会在启动器添加ma
 
 命令模式下输入 `NERDTree` 即在窗口左侧展示目录树。
 
-常用设定如下，
+常用设定如下，可写到配置文件
+```
+"" 启动的时候默认开启 NERDTree（au 即 autocmd）
+au VimEnter * NERDTree
+"" 显示隐藏文件
+let NERDTreeShowHidden=1
+"" 按F3调出/隐藏 NERDTree
+map <F3> :NERDTreeToggle<CR>
+```
+
+
 
 （完）
 
