@@ -28,7 +28,7 @@ dmp文件可以在主页的下载入口找到，安装后会在启动器添加ma
 
 目录树需要插件NERDTree。NERDTree 主页： https://www.vim.org/scripts/script.php?script_id=1658 ，在主页可以下载到 NERD_tree.zip文件。
 
-在 ~ 目录下建立文件夹 .vim，并
+在 ~ 目录下建立文件夹 .vim ，并将zip文件解压到该文件夹下，即完成该插件的安装。
 
 （完）
 
