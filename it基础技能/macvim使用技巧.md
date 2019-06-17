@@ -26,7 +26,7 @@ dmp文件可以在主页的下载入口找到，安装后会在启动器添加ma
 
 ### 目录树
 
-目录树需要插件NERDTree。
+目录树需要插件NERDTree。NERDTree 主页： https://www.vim.org/scripts/script.php?script_id=1658 ，在主页可以
 
 （完）
 
