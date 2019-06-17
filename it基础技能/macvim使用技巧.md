@@ -1,5 +1,7 @@
 
+此文档描述的vim，指macvim。
 
+macvim主页：https://macvim-dev.github.io/macvim/
 
 ## 安装 
 
