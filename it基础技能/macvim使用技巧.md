@@ -9,18 +9,18 @@ macvim主页：https://macvim-dev.github.io/macvim/
 
 dmp文件可以在主页的下载入口找到，安装后会在启动器添加macvim，建议使用这种方法安装。
 
-使用home安装则输入如下命令，安装后在终端输入`mvim`启动macvim。
+使用homebrew安装则输入如下命令，安装后在终端输入`mvim`启动macvim。
 `brew install macvim -- --with-override-system-vim --with-lua --with-luajit`
 * 选项 \-\- 是啥意思？写法如此，不这样写，会提示后面的选项不存在 
 * 选项 \-\-with-override-system-vim 按字面理解 
 * 选项 \-\-with-lua 大概是添加对lua的支持吧，也可以不加，也可以加其它的
 * 选项 \-\-with-luajit 同上 
 
-使用homebrew安装流程我参考了： https://www.zhihu.com/question/34113076 
+使用homebrew安装方法我参考了： https://www.zhihu.com/question/34113076 
 
 选项 \-\- 我参考了： https://github.com/skwp/dotfiles/issues/817 中GuyChueng的回答
 
-## 启动 
+## 配置 
 
 在终端使用`mvim`启动macvim
 
