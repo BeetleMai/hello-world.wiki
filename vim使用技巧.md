@@ -8,7 +8,9 @@ mac下安装vim，建议安装带gui的macvim，在其中使用鼠标比较方�
 `brew install macvim -- --with-override-system-vim --with-lua --with-luajit`
 * 选项 \-\- 是啥意思？写法如此，不这样写，会提示后面的选项不存在 
 * 选项 \-\-with-override-system-vim 按字面理解 
-* 选项 --with-lua --with-luajit
+* 选项 \-\-with-lua 大概是添加对lua的支持吧，也可以不加，也可以加其它的
+* 选项 \-\-with-luajit 同上
+
 
 
 
