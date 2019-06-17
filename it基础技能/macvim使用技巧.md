@@ -52,7 +52,7 @@ map <F3> :NERDTreeToggle<CR>
 
 命令模式下 `t 文件名` 可以在新标签页打开文件。
 
-以程序方式使用macvim
+以程序方式使用macvim时，
 
 （完）
 
