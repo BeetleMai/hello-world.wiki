@@ -9,9 +9,7 @@ macvim主页：https://macvim-dev.github.io/macvim/
 
 dmp文件可以在主页的下载入口找到，安装后会在启动器添加macvim，建议使用这种方法安装。
 
-
-记得先安装好homebrew。 
-
+使用home安装则输入如下命令，安装后在终端输入`mvim`启动macvim。
 `brew install macvim -- --with-override-system-vim --with-lua --with-luajit`
 * 选项 \-\- 是啥意思？写法如此，不这样写，会提示后面的选项不存在 
 * 选项 \-\-with-override-system-vim 按字面理解 
