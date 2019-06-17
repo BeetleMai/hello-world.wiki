@@ -11,7 +11,9 @@ mac下安装vim，建议安装带gui的macvim，在其中使用鼠标比较方�
 * 选项 \-\-with-lua 大概是添加对lua的支持吧，也可以不加，也可以加其它的
 * 选项 \-\-with-luajit 同上 
 
-使用homebrew安装流程我参考了这里： 
+使用homebrew安装流程我参考了： https://www.zhihu.com/question/34113076 
+
+选项 \-\- 我参考了： https://github.com/skwp/dotfiles/issues/817 中GuyChueng的回答
 
 ## 启动 
 
