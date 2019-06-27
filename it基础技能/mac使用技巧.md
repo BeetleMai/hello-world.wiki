@@ -39,7 +39,7 @@
 
 解压缩：the unarchiver，可从app store安装 
 
-文件同步：
+文件同步：freefilesync，可从官网下载：
 
 （完）
 
