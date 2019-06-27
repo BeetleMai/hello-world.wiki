@@ -33,7 +33,9 @@
 
 看图：看图，可从app store安装 
 
-看视频：iina
+看视频：iina，从官网下载：https://iina.io/ 
+
+解压缩：the unarchiver，可从
 
 （完）
 
