@@ -17,9 +17,9 @@
 
 完整快捷键请看：https://support.apple.com/zh-cn/HT201236 
 
-## 共享 
+## 电脑间传数据 
 
-两台mac之间传文件，可以使用 隔空投送 快速实现，详见：https://support.apple.com/zh-cn/HT203106 
+如果只是复制粘贴，可以使用 隔空投送 快速实现，详见：https://support.apple.com/zh-cn/HT203106 
 
 其它
 
