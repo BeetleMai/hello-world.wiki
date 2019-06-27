@@ -23,9 +23,15 @@
 
 ## 安装各种东西 
 
+### homebrew
+
 普通应用从app store安装或者从网页下载安装，自不必说。
 
 但有些东西没有打好包，就得从终端安装了，这时候就要用到homebrew了。首先安装homebrew`$ brew install wget`，然后再按照各个东西的文档安装。homebrew说明文档： https://brew.sh/index_zh-cn 
+
+### 常用应用 
+
+看图：看图，从appstore
 
 （完）
 
