@@ -29,7 +29,9 @@
 
 ### 使用移动硬盘或u盘 
 
-移动硬盘或u盘的文件系统建议使用exfat，因为mac和windows都能读写exfat。而mac默认只能读ntfs，而不能写。虽然mac在安装paragon或tuxera等应用后可以写nt
+移动硬盘或u盘的文件系统建议使用exfat，因为mac和windows都能读写exfat。
+
+不建议使用ntfs，因为mac默认只能读ntfs，而不能写。虽然mac在安装paragon或tuxera等应用后，或者执行若干命令行后可以写ntfs，
 
 ## 安装各种东西 
 
