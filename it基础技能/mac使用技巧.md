@@ -21,6 +21,8 @@
 
 两台mac之间传文件，可以使用 隔空投送 快速实现，详见：https://support.apple.com/zh-cn/HT203106 
 
+其它
+
 ## 安装各种东西 
 
 ### homebrew
