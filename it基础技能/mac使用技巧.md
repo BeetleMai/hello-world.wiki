@@ -17,7 +17,7 @@
 
 完整快捷键请看：https://support.apple.com/zh-cn/HT201236 
 
-## 电脑间传数据 
+## 传数据 
 
 如果只是复制粘贴，可以使用 隔空投送 快速实现，详见：https://support.apple.com/zh-cn/HT203106 
 
@@ -29,7 +29,9 @@
 
 普通应用从app store安装或者从网页下载安装，自不必说。
 
-但有些东西没有打好包，就得从终端安装了，这时候就要用到homebrew了。首先安装homebrew`$ brew install wget`，然后再按照各个东西的文档安装。homebrew说明文档： https://brew.sh/index_zh-cn 
+但有些东西没有打好包，就得从终端安装了，这时候就要用到homebrew了。首先安装homebrew`$ brew install wget`，然后再按照各个东西的文档安装。
+
+homebrew文档： https://brew.sh/index_zh-cn 
 
 ### 常用应用 
 
@@ -39,7 +41,7 @@
 
 解压缩：the unarchiver，可从app store安装 
 
-文件同步：freefilesync，可从官网下载：
+文件同步：freefilesync，可从官网下载：https://freefilesync.org/
 
 （完）
 
