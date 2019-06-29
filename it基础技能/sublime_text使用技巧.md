@@ -3,11 +3,11 @@
 
 建议多使用快捷键， windows 和 mac 的快捷键不同，一般 windows 的 ctrl 和 mac 的 cmd 等价，下文中括号内是 mac 的快捷键。
 
-打开命令面板： shift + ctrl + p （ shift + cmd + p ），包含菜单全部功能，不需要用鼠标~
+打开命令面板： shift + ctrl + p （ shift + cmd + p ），包含菜单全部功能，不需要用鼠标。
 
-编辑器的很多扩展功能通过插件实现，先安装Package Control以便安装插件。 
+编辑器的很多扩展功能通过插件实现，先安装Package Control以便安装插件。 打开命令面板，搜索并选择 Install Package Control ，按 enter 即可安装Package Control。
 
-打开命令面板，搜索并选择 Install Package Control ，按 enter 安装。打开命令面板并输入 Install Package ，即可搜索并安装插件。 
+安装后Package Control后，打开命令面板并输入 Install Package ，即可搜索并安装插件。 
 
 中文菜单
 
