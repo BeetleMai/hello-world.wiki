@@ -11,7 +11,7 @@ p值来自统计学的假设检验。
 
 假设检验中p值的含义：https://www.zhihu.com/question/23149768 
 
-
+假设检验中H0和H1的选择：https://www.zhihu.com/question/24168200
 
 excel数据分析“回归”结果解释：https://www.zhihu.com/question/19600307
 
