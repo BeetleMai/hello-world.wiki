@@ -10,6 +10,9 @@ p值来自统计学的假设检验。
 参考文献：
 
 假设检验中p值的含义：https://www.zhihu.com/question/23149768 
+
+
+
 excel数据分析“回归”结果解释：http://blog.sina.com.cn/s/blog_a20c88b601014j9x.html
 
 （完）
