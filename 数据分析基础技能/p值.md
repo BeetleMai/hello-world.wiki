@@ -13,6 +13,6 @@ p值来自统计学的假设检验。
 
 
 
-excel数据分析“回归”结果解释：http://blog.sina.com.cn/s/blog_a20c88b601014j9x.html
+excel数据分析“回归”结果解释：https://www.zhihu.com/question/19600307
 
 （完）
